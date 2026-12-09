@@ -1,0 +1,14 @@
+SVM CAT VS DOG CLASSIFICATION
+Total images: 2000
+Training images: 1600
+Testing images: 400
+Accuracy: 64.75%
+
+              precision    recall  f1-score   support
+
+         Cat       0.68      0.56      0.61       200
+         Dog       0.63      0.73      0.68       200
+
+    accuracy                           0.65       400
+   macro avg       0.65      0.65      0.64       400
+weighted avg       0.65      0.65      0.64       400
